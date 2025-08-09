@@ -1,0 +1,318 @@
+@import url("https://fonts.googleapis.com/css2?family=Finger+Paint&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap");
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: rgb(20, 20, 20);
+  color: white;
+}
+
+.navbar {
+  height: 5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  align-content: center;
+  font-size: 1.2rem;
+  gap: 2rem;
+}
+
+.nav:hover {
+  color: red;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav {
+  text-decoration: none;
+  color: white;
+}
+
+.hero {
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url(./pantball-hero.jpg);
+  height: calc(100vh - 5rem);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.titel {
+  font-family: "Finger Paint", sans-serif;
+  font-size: 5rem;
+  padding: 5rem;
+}
+
+.untertitel {
+  font-size: 1.5rem;
+  font-family: "Winky Rough", sans-serif;
+  padding: 2rem;
+}
+
+.action {
+  text-decoration: none;
+  color: white;
+  padding: 1.5rem;
+}
+
+.button {
+  background-color: red;
+  border: 1px solid red;
+  display: inline-block;
+  padding: 1rem 2rem;
+  color: white;
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.button:hover {
+  background: transparent;
+}
+
+.über-uns-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.über-uns {
+  display: grid;
+}
+
+.container {
+  max-width: 85%;
+  margin: 0 auto;
+}
+
+.überschrift {
+  padding-top: 2rem;
+  font-size: 2rem;
+  width: fit-content;
+  font-family: "Winky Rough", sans-serif;
+  border-bottom: 1px solid red;
+}
+
+.text {
+  padding-top: 0.8rem;
+}
+
+.Bilder-über-uns {
+  width: 100%;
+  display: flex;
+  gap: 0.5rem;
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+}
+
+.Bild-über-uns {
+  width: 100%;
+  object-fit: cover;
+  aspect-ratio: 4 / 3;
+}
+
+.Bild-groß {
+  min-width: 50%;
+}
+
+.Bilder-über-uns-klein {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.info-wrapper {
+  padding-bottom: 2rem;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url(./Paintball5.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+}
+
+table {
+  padding-top: 1rem;
+  width: 100%;
+}
+
+td {
+  padding: 0.2rem;
+  text-align: right;
+}
+
+.zentriert {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.kontakt-bild {
+  width: 100%;
+  height: 100%;
+  padding-top: 2rem;
+}
+
+.kontakt-action {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: baseline;
+}
+
+.button-inverted {
+  display: inline-block;
+  padding: 1rem 2rem;
+  border: 1px solid red;
+  color: white;
+  text-decoration: none;
+  background-color: red;
+  transition: all 0.2s ease-in-out;
+}
+
+.button-inverted {
+  background-color: transparent;
+  color: red;
+}
+
+.kontakt-content {
+  padding-bottom: 2rem;
+}
+
+.footer {
+  background-color: rgb(49, 49, 49);
+  padding-top: 2rem;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer-item {
+  padding-top: 0.5rem;
+  color: white;
+  text-decoration: none;
+}
+
+.footer-item:hover {
+  color: red;
+  transition: all 0.3s ease-in-out;
+}
+
+.copyright {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.info-preise {
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url(./Paintball2.jpg);
+  height: calc(100vh - 5rem);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.geld {
+  padding: 1rem;
+}
+
+@media only screen and (max-width: 600px) {
+  .titel {
+    font-size: 3rem;
+    padding: 3rem;
+  }
+
+  .untertitel {
+    font-size: 1rem;
+    padding: 1.5rem;
+  }
+}
+
+@media only screen and (min-width: 600px) {
+  .navbar {
+    font-size: 1.5rem;
+    gap: 3rem;
+  }
+
+  .footer-item {
+    font-size: 1.5rem;
+  }
+
+  .kontakt-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .kontakt-bild {
+    width: 60%;
+  }
+
+  .zeit {
+    font-size: 1.2rem;
+  }
+
+  .geld {
+    font-size: 1.2rem;
+  }
+}
+
+@media only screen and (min-width: 1000px) {
+  .navbar {
+    font-size: 2rem;
+    gap: 3.5rem;
+  }
+
+  .footer-item {
+    font-size: 2rem;
+  }
+
+  .zeit {
+    font-size: 1.5rem;
+  }
+
+  .geld {
+    font-size: 1.5rem;
+  }
+}
+
+@media only screen and (min-width: 1400px) {
+  .container {
+    max-width: 1200px;
+  }
+
+  .zeit {
+    font-size: 2rem;
+  }
+
+  .geld {
+    font-size: 2rem;
+  }
+}
